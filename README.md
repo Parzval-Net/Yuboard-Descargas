@@ -14,7 +14,26 @@ Yuboard es portable: no se instala ni pide permisos de administrador.
 2. Déjalo en una carpeta propia donde puedas escribir, por ejemplo dentro de Documentos.
 3. Ábrelo.
 
-La aplicación no tiene firma digital de Windows, por lo que SmartScreen puede mostrar una advertencia la primera vez. Descárgala solo desde esta página. Para continuar, elige **Más información** y luego **Ejecutar de todas formas**. En un equipo administrado por tu empresa, consulta primero con el área de TI.
+## Advertencias de Windows
+
+Yuboard no tiene firma digital de Windows, por lo que el sistema no puede comprobar quién lo publica. Al abrirlo puede aparecer uno de estos cuadros:
+
+- **Advertencia de seguridad de Abrir archivo**, con el texto "No se pudo comprobar el editor". Tiene los botones **Ejecutar** y **Cancelar**.
+- **SmartScreen**. Para continuar se elige **Más información** y luego **Ejecutar de todas formas**.
+
+Antes de continuar, confirma que descargaste el archivo desde este repositorio y verifica su huella. Abre PowerShell en la carpeta donde lo dejaste y ejecuta:
+
+```powershell
+Get-FileHash .\Yuboard.exe -Algorithm SHA256
+```
+
+El resultado debe ser igual al de tu versión, sin importar mayúsculas o minúsculas:
+
+| Versión | SHA-256 de `Yuboard.exe` |
+| --- | --- |
+| 1.0.0 | `94c34ca53d6c4a00a822541cde0403df34b6021cdd7fd342c49694162e38d455` |
+
+Si no coincide, no lo ejecutes y bórralo. En un equipo administrado por tu empresa, consulta primero con el área de TI.
 
 ## Actualizar
 

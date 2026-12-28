@@ -4,7 +4,7 @@ Pizarra de diagramas de red para Windows. Funciona sin conexión y guarda los di
 
 Fork creado por Nicolás. Idea original: Jose P.
 
-Este repositorio contiene solo las descargas. La primera versión será la 1.0.0 y aún no está publicada.
+Este repositorio contiene solo las descargas.
 
 ## Usar
 

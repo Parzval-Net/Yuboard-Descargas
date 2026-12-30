@@ -1,18 +1,40 @@
 # Yuboard
 
-Pizarra de diagramas de red para Windows. Funciona sin conexión y guarda los diagramas en tu equipo.
+Pizarra de diagramas de red para Windows y Mac. Funciona sin conexión y guarda los diagramas en tu equipo.
 
 Fork creado por Nicolás. Idea original: Jose P.
 
 Este repositorio contiene solo las descargas.
 
-## Usar
+## Usar en Windows
 
 Yuboard es portable: no se instala ni pide permisos de administrador.
 
 1. Abre [Releases](../../releases/latest) y descarga `Yuboard.exe`. El archivo `latest.json` lo usa la aplicación para actualizarse: no necesitas descargarlo.
 2. Déjalo en una carpeta propia donde puedas escribir, por ejemplo dentro de Documentos.
 3. Ábrelo.
+
+## Usar en Mac
+
+Requiere un Mac con Apple Silicon (M1 o posterior) y macOS 13 o superior.
+
+1. Abre [Releases](../../releases/latest) y descarga `Yuboard-mac.dmg`.
+2. Ábrelo y arrastra Yuboard a Aplicaciones.
+3. Abre Yuboard desde Aplicaciones.
+
+Yuboard no está verificado por Apple, por lo que macOS lo bloquea la primera vez. Antes de autorizarlo, confirma que lo descargaste desde este repositorio y verifica su huella en Terminal:
+
+```bash
+shasum -a 256 ~/Downloads/Yuboard-mac.dmg
+```
+
+| Versión | SHA-256 de `Yuboard-mac.dmg` |
+| --- | --- |
+| 1.0.1 | `e3ea1be11cd142215d3a47f46cb832d30e5944d8efd734aca7ddc79b25149dcb` |
+
+Si coincide, intenta abrir Yuboard una vez. Luego entra a **Configuración del Sistema**, **Privacidad y seguridad**, busca el aviso sobre Yuboard en la sección Seguridad y elige **Abrir de todos modos**. macOS lo pide una sola vez. El procedimiento está en el [soporte de Apple](https://support.apple.com/es-lamr/guide/mac-help/mh40617/mac).
+
+Si no coincide, no lo abras y bórralo. En un equipo administrado por tu empresa, consulta primero con el área de TI.
 
 ## Advertencias de Windows
 
@@ -38,8 +60,8 @@ Si no coincide, no lo ejecutes y bórralo. En un equipo administrado por tu empr
 
 ## Actualizar
 
-Yuboard avisará cuando haya una versión nueva y permitirá actualizar desde la aplicación. También puedes descargar el `Yuboard.exe` más reciente y reemplazar el anterior con Yuboard cerrado.
+Yuboard avisará cuando haya una versión nueva y permitirá actualizar desde la aplicación. También puedes descargar el archivo más reciente y reemplazar el anterior con Yuboard cerrado.
 
 ## Quitar
 
-Cierra Yuboard y borra su carpeta. Tus diagramas no se borran si los guardaste en otro lugar.
+En Windows, cierra Yuboard y borra su carpeta. En Mac, ciérralo y mueve Yuboard de Aplicaciones a la Papelera. Tus diagramas no se borran si los guardaste en otro lugar.
